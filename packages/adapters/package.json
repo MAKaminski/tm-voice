@@ -19,7 +19,7 @@
     "@aws-sdk/s3-request-presigner": "^3.1129.0",
     "@smithy/fetch-http-handler": "^5.8.0",
     "@tm/shared": "workspace:*",
-    "zod": "^3.24.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
